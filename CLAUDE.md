@@ -14,6 +14,12 @@ built as a **polyrepo** of 4 repos that talk only through published npm versions
 
 https://github.com/GD-0606/gdkriti-config
 
+gdkriti-config publishes `@gdkriti/config`: dev-time presets only. ESLint flat config
+(`/eslint`: `baseConfig`, `reactConfig`), tsconfig presets (`/tsconfig/base.json`,
+`/tsconfig/react-library.json`), Prettier (`/prettier`) and Vitest (`/vitest`).
+Sources in `src/`, built to `dist/` with `tsc`. Nothing ends up in app bundles.
+Depends on no other `@gdkriti` package (bottom of the chain).
+
 ## Architecture rules (never break these)
 
 - Dependencies point one way: docs → ui → tokens → config. Never import "upward".
