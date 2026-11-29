@@ -131,6 +131,10 @@ dist
 # pnpm
 .pnpm-store
 
+# This repo uses pnpm only (pnpm-lock.yaml). Never commit another manager's lockfile.
+package-lock.json
+yarn.lock
+
 # yarn v3
 .pnp.*
 .yarn/*

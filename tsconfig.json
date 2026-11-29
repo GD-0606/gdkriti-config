@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig/base.json",
+  "compilerOptions": {
+    // This package runs directly in Node (no bundler), so use Node's resolution.
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "rootDir": "src",
+    "outDir": "dist",
+    "declaration": true,
+    "declarationMap": true
+  },
+  "include": ["src"]
+}
